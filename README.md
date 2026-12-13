@@ -1,35 +1,46 @@
-# Hi, I'm CHOIIIDAHOON 👋
+# Dahoon Choi
 
-Full-stack Developer focused on practical web applications and AI-related projects.
+**Backend Software Engineer**  
+Enterprise Systems · Transaction Processing · System Integration
 
-## 🚀 About Me
-- Building web tools and backend systems
-- Interested in AI applications and real-world software
-- Continuously improving through personal projects
+8년간 EMR/HIS 기반 엔터프라이즈 소프트웨어를 개발하며 복잡한 비즈니스 로직, 데이터 처리, 외부 시스템 연동 및 서비스 운영 경험을 쌓아 왔습니다.
 
-## 💻 Tech Stack
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat&logo=html5&logoColor=white)
+Java/Spring 기반 백엔드 개발과 안정적인 트랜잭션 처리, AI 에이전트 및 인프라 자동화에 관심이 있습니다.
 
-## 📂 Featured Projects
+## Engineering Experience
 
-### 💰 Budget
-Personal budget management web application.
-- **Tech**: JavaScript, React
-- **Live**: [https://budget-sand.vercel.app](https://budget-sand.vercel.app)
-- **Repo**: [budget](https://github.com/CHOIIIDAHOON/budget)
+- Enterprise application development
+- Business logic & transaction processing
+- Database-driven applications & SQL
+- External system integration
+- Production operations & troubleshooting
 
-### 🧠 AI / Backend Projects
-Various experiments with AI tools and backend systems (Python, etc.).
-- Check out: [barin-ai](https://github.com/CHOIIIDAHOON/barin-ai), [brain-real](https://github.com/CHOIIIDAHOON/brain-real), [career](https://github.com/CHOIIIDAHOON/career)
+## Technical Skills
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CHOIIIDAHOON&show_icons=true&theme=tokyonight)
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, C#, .NET, Pro*C |
+| Database | Oracle, MySQL, SQL |
+| Frontend | React, JavaScript |
+| Infrastructure | Linux, Docker, Nginx |
+| Automation | Python, MCP, FastMCP |
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CHOIIIDAHOON&layout=compact&theme=tokyonight)
+## Personal Projects
+
+| Project | Focus |
+| --- | --- |
+| [budget](https://github.com/CHOIIIDAHOON/budget) | Personal finance management · React |
+| [land](https://github.com/CHOIIIDAHOON/land) | Data collection and query tools · Python, MCP |
+| [career](https://github.com/CHOIIIDAHOON/career) | Recruitment data collection · Python, MCP |
+| [oci](https://github.com/CHOIIIDAHOON/oci) | Cloud infrastructure automation · Python |
+
+## Engineering Interests
+
+- Reliable backend architecture
+- Database performance & transaction integrity
+- AI agent integration
+- Infrastructure automation
 
 ---
 
-Feel free to reach out if you'd like to connect or collaborate!
+[Explore repositories](https://github.com/CHOIIIDAHOON?tab=repositories)

@@ -1,9 +1,9 @@
 # 최다훈 · Dahoon Choi
 
 **Enterprise Application / Backend Engineer**
-의료정보시스템(EMR · HIS) 8년 · Java/Spring Boot 3년 · MCP 기반 AI 에이전트 실전
+의료정보시스템(EMR · HIS) 7년 · Java/Spring Boot 3년 · MCP 기반 AI 에이전트 실전
 
-병원의 원무·청구·수납이 실제로 돌아가게 만드는 일을 8년 했습니다.
+병원의 원무·청구·수납이 실제로 돌아가게 만드는 일을 7년 했습니다.
 지금은 같은 문제를 Java 21 · Spring Boot · MySQL로 다시 풀고 있고, AI 에이전트가 업무 데이터를 안전하게 다룰 수 있게 MCP 서버를 붙이는 쪽을 파고듭니다.
 
 ---
